@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Carta Carmesí dance obsessed</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@0;1&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+body{
+    margin:0;
+    min-height:100vh;
+    background: linear-gradient(-45deg, #c94b63, #8b0015, #4b0000, #c94b63);
+    background-size: 400% 400%;
+    animation: fondo 10s ease infinite;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:'Playfair Display', serif;
+    cursor: url('https://cur.cursors-4u.net/cursors/cur-11/cur1054.cur'), auto;
+}
+
+@keyframes fondo{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+/* CARTA */
+.carta{
+    position:relative;
+    z-index:2;
+    background: rgba(120, 20, 40, 0.75);
+    border:1px solid #9c2a3c;
+    border-radius:22px;
+    padding:40px;
+    max-width:720px;
+    width:85%;
+    color:#ffe0e6;
+    box-shadow:0 0 35px rgba(160,0,40,0.6);
+    animation: flotar 4s ease-in-out infinite;
+    transition:0.4s;
+}
+
+.carta:hover{
+    box-shadow:0 0 60px rgba(255,0,80,0.9);
+    transform:scale(1.02);
+}
+
+@keyframes flotar{
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-10px);}
+    100%{transform:translateY(0);}
+}
+
+/* TITULO */
+h1{
+    font-family:'Great Vibes', cursive;
+    font-size:60px;
+    text-align:center;
+    color:#8b0015;
+    margin-bottom:25px;
+    animation: glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes glow{
+    from{text-shadow:0 0 5px #8b0015;}
+    to{text-shadow:0 0 20px #ff4d6d, 0 0 30px #ff4d6d;}
+}
+
+/* TEXTO */
+.sangre{
+    position:relative;
+    font-size:19px;
+    line-height:1.9;
+    text-align:justify;
+}
+
+.sangre::after{
+    content:"";
+    position:absolute;
+    left:0;
+    right:0;
+    bottom:-14px;
+    height:18px;
+    background:
+        radial-gradient(circle at 12% 0, #8b0000 25%, transparent 26%),
+        radial-gradient(circle at 35% 0, #a00000 30%, transparent 31%),
+        radial-gradient(circle at 58% 0, #7a0000 28%, transparent 29%),
+        radial-gradient(circle at 82% 0, #5a0000 35%, transparent 36%);
+    animation: gotear 1.5s infinite ease-in-out;
+    opacity:0.85;
+}
+
+@keyframes gotear{
+    0%{transform:translateY(0);}
+    50%{transform:translateY(7px);}
+    100%{transform:translateY(0);}
+}
+
+/* FIRMA */
+.firma{
+    text-align:right;
+    margin-top:30px;
+    font-style:italic;
+    color:#ffd1d8;
+}
+
+/* VIDEO */
+.video-wrapper{
+    margin-top:30px;
+    border-radius:16px;
+    overflow:hidden;
+    box-shadow:0 0 20px rgba(0,0,0,0.6);
+    transition:0.4s;
+}
+
+.video-wrapper:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 40px rgba(255,0,80,0.8);
+}
+
+.video-wrapper iframe{
+    width:100%;
+    height:315px;
+    border:none;
+}
+
+/* PETALOS */
+.petalo{
+    position:fixed;
+    top:-10%;
+    width:12px;
+    height:20px;
+    background: radial-gradient(circle, #ff4d6d, #800020);
+    border-radius:0 70% 0 70%;
+    opacity:0.9;
+    animation: caer linear infinite;
+    z-index:1;
+}
+
+@keyframes caer{
+    0%{transform:translateX(0) rotate(0deg);}
+    100%{transform:translateX(70px) rotate(360deg); top:110%;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- PETALOS -->
+<script>
+for(let i=0;i<50;i++){
+    let p=document.createElement("div");
+    p.className="petalo";
+    p.style.left=Math.random()*100+"vw";
+    p.style.animationDuration=6+Math.random()*6+"s";
+    p.style.animationDelay=Math.random()*5+"s";
+    p.style.transform = "rotate(" + Math.random()*360 + "deg)";
+    document.body.appendChild(p);
+}
+</script>
+
+<div class="carta">
+    <h1>...</h1>
+
+    <div class="sangre">
+        <p>
+No es deseo de poseer tu libertad,  
+es el miedo profundo de perderte,  
+la necesidad intensa de sentirte cerca,  
+de saberte real, existente, mía en el pensamiento.  
+
+Es una obsesión nacida del amor que arde demasiado,  
+que vigila, que cuida, que se aferra,  
+aunque a veces no sepa dónde termina el querer  
+y dónde empieza el temblor y el carmesí sangriento  
+de la hiperfijación,  
+esa que provoca una hemorragia  
+emocionalmente peligrosa en mi corazón
+        </p>
+
+        <p>
+Soy el humano exacto que encajaría contigo.  
+El reflejo torcido que responde  
+cuando miras demasiado hondo.  
+Nadie más podría ocupar ese espacio  
+sin romper algo esencial.  
+
+Quiero que seas mi complemento,  
+no como si te faltara algo,  
+pero sé —con una certeza enfermiza—  
+que mi existencia podría complementar  
+cualquier cosa que no tengas,  
+así como la tuya completa la mía.  
+
+Solo yo puedo ser tu complemento.  
+Nadie más podría.  
+Solo yo puedo ser un complemento perfecto.  
+Y si no lo soy, debes pulirme  
+y satisfacer mi macabro corazón,  
+para convertirme en un complemento eterno.
+        </p>
+    </div>
+
+    <div class="firma">
+        — unknow
+    </div>
+
+    <div class="video-wrapper">
+        <iframe
+            src="https://drive.google.com/file/d/1i2ohZ3MyKS7D7yDUS0xTqG29xq4lD6vW/preview"
+            allow="autoplay"
+            allowfullscreen>
+        </iframe>
+    </div>
+</div>
+
+</body>
+</html>
